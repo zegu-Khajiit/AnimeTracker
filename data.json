@@ -1,0 +1,37 @@
+{
+  "watching": [
+    {
+      "id": "frieren",
+      "title": "葬送的芙莉莲",
+      "coverUrl": "https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=anime%20key%20visual%2C%20fantasy%20adventure%2C%20calm%20mood%2C%20silver-haired%20mage%2C%20soft%20cinematic%20lighting%2C%20clean%20composition%2C%20high%20detail%2C%20modern%20anime%20style%2C%20no%20text%2C%20no%20logo&image_size=portrait_4_3",
+      "startDate": "2026-04-25",
+      "updateDay": "周五",
+      "currentEpisode": 6,
+      "totalEpisodes": 28,
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    },
+    {
+      "id": "orb",
+      "title": "宇宙探索日志",
+      "coverUrl": "https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=sci-fi%20anime%20poster%2C%20astronaut%20silhouette%2C%20deep%20space%2C%20blue%20accent%20colors%2C%20minimalist%20modern%20design%2C%20sharp%20lighting%2C%20high%20detail%2C%20no%20text%2C%20no%20logo&image_size=portrait_4_3",
+      "startDate": "2026-04-18",
+      "updateDay": "周日",
+      "currentEpisode": 3,
+      "totalEpisodes": 12,
+      "updatedAt": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "id": "mystery",
+      "title": "雨夜推理剧场",
+      "coverUrl": "https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=detective%20anime%20cover%2C%20rainy%20city%20night%2C%20neon%20lights%2C%20film%20noir%20mood%2C%20minimal%20composition%2C%20high%20detail%2C%20modern%20anime%20illustration%2C%20no%20text%2C%20no%20logo&image_size=portrait_4_3",
+      "startDate": "2026-04-10",
+      "updateDay": "不定时",
+      "currentEpisode": 9,
+      "totalEpisodes": 12,
+      "updatedAt": "2026-04-21T00:00:00.000Z"
+    }
+  ],
+  "history": [],
+  "tags": ["神作", "轻松向", "弃剧", "烂尾"]
+}
+
